@@ -1,0 +1,10 @@
+title: "Global Engineering Notes & Tutorials"
+description: "Multilingual developer guides, system architecture notes, and practical tutorials for AI agent & harness workflows."
+url: "https://ls4580000.github.io"
+baseurl: "/devnotes-global"
+theme: minima
+permalink: /:categories/:year/:month/:day/:title/
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-seo-tag
