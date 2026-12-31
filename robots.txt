@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ls4580000.github.io/devnotes-global/sitemap.xml
